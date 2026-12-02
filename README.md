@@ -1,56 +1,111 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:D4AF37,100:0D0D0D&height=200&section=header&text=SAMPATHI%20YASWANTH&fontSize=44&fontColor=FFD700&animation=fadeIn&fontAlignY=40" width="100%"/>
+
+<!-- ================= HEADER ================= -->
 
 <h1 align="center">Hi 👋, I'm Yaswanth</h1>
-<h3 align="center">A passionate CSE student and AI/ML engineer-in-training from India who loves building products</h3>
 
-<img align="right" alt="Coding" width="400" src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/06f21a161921919.63cd7887d0a70.gif">
+<h3 align="center">
+  B.Tech CSE (AI & ML) Student | Aspiring Software Developer
+</h3>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=yashu440&label=Profile%20views&color=0e75b6&style=flat" alt="yashu440" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=18&pause=1500&color=36BCF7&center=true&vCenter=true&width=550&lines=Passionate+about+Software+Development;Exploring+Artificial+Intelligence+%26+ML;Learning+Java%2C+Python+%26+SQL;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
 </p>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/sampathi-yaswanth-a620ba37a/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://yashuuuuuu.ai.studio" target="_blank">
-    <img src="https://img.shields.io/badge/-Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="mailto:yaswanthsampathi@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://www.instagram.com/_yashu.__07" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-</p>
+---
 
-🚀 About Me
-- 🎓 CSE student at **Kalasalingam Academy of Research and Education (KARE)**
-- 🌱 I'm currently learning **Machine Learning and Generative AI**
-- 👨‍💻 My projects are available at [yashuuuuuu.ai.studio](https://yashuuuuuu.ai.studio)
-- 💬 Ask me about **Python, Java, Flask, Algorithms**
-- 🎮 Play my game: [Night Lane](https://yashu440.github.io/night-lane/)
-- 📫 How to reach me: **yaswanthsampathi@gmail.com**
+## 👨‍💻 About Me
 
-## 🛠️ Languages and Tools
-[![My Skills](https://skillicons.dev/icons?i=python,java,js,html,css,pytorch,flask,django,nodejs,flutter,firebase,supabase,vercel,git,github&perline=8)](https://skillicons.dev)
+- 🎓 B.Tech Computer Science Engineering (AI & ML) student.
+- 💻 Interested in Software Development and Artificial Intelligence.
+- 🌱 Currently strengthening my skills in Java, SQL and Python.
+- 🚀 Enjoy building practical projects and exploring new technologies.
+- 🤝 Interested in learning, collaborating and solving real-world problems.
+- 📍 India
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Web Technologies**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+
+---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech |
-|:---|:---|:---|
-| [Chess Engine](https://github.com/yashu440/chess-engine) | Move-evaluation engine using minimax with alpha-beta pruning and capture-first move ordering | Python, Game AI |
-| [GenAI Learning Platform](https://github.com/yashu440/genai-learning-platform) | Flask platform where generative AI builds personalized, adaptive learning paths | Flask, Python, GenAI |
-| [Task Manager](https://github.com/yashu440/task-manager) | Desktop productivity app with full CRUD and persistent local storage | Python, SQLite, Tkinter |
-| [Night Lane](https://github.com/yashu440/night-lane) | Animated top-down driving game, playable in the browser and on phone | JavaScript |
+### 1. SafeSphere
+- A safety-focused application with emergency assistance features.
+- Built using React, Firebase and AI integration.
+- Includes authentication, emergency alerts and community help features.
 
-## 📊 GitHub Stats
+### 2. Flight Booking System
+- Console-based flight booking application.
+- Developed using Core Java and arrays.
+- Includes user registration, login, flight search and booking functionality.
+- Implements Quick Sort for price-based flight sorting.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yashu440&show_icons=true&locale=en&layout=compact" alt="yashu440" /></p>
+### 3. Crop Advisor
+- An agriculture-focused project that provides crop recommendations.
+- Uses multiple input parameters to support crop selection.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yashu440&show_icons=true&locale=en" alt="yashu440" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yashu440&" alt="yashu440" /></p>
+### 4. Electrical Billing System
+- A console-based billing application developed using Core Java.
+- Uses arrays and object-oriented programming concepts.
 
 ---
-⭐️ From [yashu440](https://github.com/yashu440)
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yashu440&show_icons=true&theme=default&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashu440&layout=compact&theme=default&hide_border=true" height="160" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yashu440&theme=default&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sampathi-yaswanth-a620ba37a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" />
+  </a>
+  <a href="https://github.com/yashu440">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github" />
+  </a>
+</p>
+
+📧 Email: yaswanthsampathi@gmail.com
+
+---
+
+<p align="center">
+  <i>"Learning continuously, building consistently, and improving every day."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! 😊
+</p>
