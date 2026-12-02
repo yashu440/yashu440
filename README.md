@@ -157,42 +157,23 @@ Also: JWT auth • Tkinter • Termux / Android scripting
 
 </details>
 
-### 📌 Open Source Repos
+### 📌 Repositories
+
+| Repo | What it is | Info |
+|---|---|---|
+| 🛡️ [**SafeSphere**](https://github.com/yashu440/SafeSphere-02) | Safety app with emergency alerts, community help and a multilingual Gemini AI assistant | ![Language](https://img.shields.io/github/languages/top/yashu440/SafeSphere-02?style=flat&color=D4AF37&labelColor=0D0D0D) ![Stars](https://img.shields.io/github/stars/yashu440/SafeSphere-02?style=flat&color=D4AF37&labelColor=0D0D0D) |
+| 🎓 [**GenAI Learning Platform**](https://github.com/yashu440/genai-learning-platform) | Personalized learning paths generated with Generative AI | ![Language](https://img.shields.io/github/languages/top/yashu440/genai-learning-platform?style=flat&color=D4AF37&labelColor=0D0D0D) ![Stars](https://img.shields.io/github/stars/yashu440/genai-learning-platform?style=flat&color=D4AF37&labelColor=0D0D0D) |
+| ♟️ [**Chess Engine**](https://github.com/yashu440/chess-engine) | Minimax with Alpha-Beta Pruning and capture-first move ordering | ![Language](https://img.shields.io/github/languages/top/yashu440/chess-engine?style=flat&color=D4AF37&labelColor=0D0D0D) ![Stars](https://img.shields.io/github/stars/yashu440/chess-engine?style=flat&color=D4AF37&labelColor=0D0D0D) |
+| 🚗 [**Night Lane**](https://github.com/yashu440/night-lane) | Top-down browser driving game, [play it here](https://yashu440.github.io/night-lane/) | ![Language](https://img.shields.io/github/languages/top/yashu440/night-lane?style=flat&color=D4AF37&labelColor=0D0D0D) ![Stars](https://img.shields.io/github/stars/yashu440/night-lane?style=flat&color=D4AF37&labelColor=0D0D0D) |
+| ✅ [**Task Manager**](https://github.com/yashu440/task-manager) | Desktop CRUD app with persistent local storage (SQLite) | ![Language](https://img.shields.io/github/languages/top/yashu440/task-manager?style=flat&color=D4AF37&labelColor=0D0D0D) ![Stars](https://img.shields.io/github/stars/yashu440/task-manager?style=flat&color=D4AF37&labelColor=0D0D0D) |
 
 <p align="center">
-  <a href="https://github.com/yashu440/SafeSphere-02">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=SafeSphere-02&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
-  </a>
-  <a href="https://github.com/yashu440/genai-learning-platform">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=genai-learning-platform&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/yashu440/chess-engine">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=chess-engine&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
-  </a>
-  <a href="https://github.com/yashu440/night-lane">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=night-lane&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
-  </a>
-  <a href="https://github.com/yashu440/task-manager">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=task-manager&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
-  </a>
+  <a href="https://github.com/yashu440?tab=repositories"><img src="https://img.shields.io/badge/📂_View_all_repositories-D4AF37?style=for-the-badge&labelColor=0D0D0D"/></a>
 </p>
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yashu440&show_icons=true&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashu440&layout=compact&theme=transparent&hide_border=true&title_color=D4AF37" height="165" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashu440&bg_color=0D0D0D&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
-</p>
-
-### 🐍 Contribution Snake
+## 🐍 Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/yashu440/yashu440/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
