@@ -1,165 +1,219 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:D4AF37,100:0D0D0D&height=180&section=header&text=SAMPATHI%20YASWANTH&fontSize=40&fontColor=FFD700&fontAlignY=40" width="100%"/>
-
-<h1 align="center">Hi 👋, I'm Yaswanth</h1>
-
-<h3 align="center">AI/ML Engineer in the making | Full-Stack Developer | Building AI products for real-world problems</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:D4AF37,100:0D0D0D&height=200&section=header&text=SAMPATHI%20YASWANTH&fontSize=42&fontColor=FFD700&fontAlignY=38&animation=fadeIn&desc=AI%2FML%20Engineer%20in%20the%20making&descSize=18&descColor=FFFFFF&descAlignY=60" width="100%"/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yashu440&label=Profile%20Views&color=D4AF37&style=flat" alt="Profile Views"/>
+  <a href="https://github.com/yashu440">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=D4AF37&center=true&vCenter=true&width=720&height=50&lines=Hi+%F0%9F%91%8B+I'm+Yaswanth;CSE+(AI+%26+ML)+%40+KARE;I+build+AI+products+for+real-world+problems;Farmers+%E2%80%A2+Safety+%E2%80%A2+Voice+%E2%80%A2+GenAI;Open+to+internships+%26+collaborations+%F0%9F%9A%80" alt="Typing animation"/>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sampathi-yaswanth-a620ba37a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://yashuuuuuu.ai.studio">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-D4AF37?style=flat&logo=google-chrome&logoColor=black"/>
-  </a>
-  <a href="mailto:yaswanthsampathi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/_yashu.__07">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat&logo=instagram&logoColor=white"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=yashu440&label=Profile%20Views&color=D4AF37&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/yashu440?label=Followers&style=for-the-badge&color=D4AF37&labelColor=0D0D0D" alt="Followers"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sampathi-yaswanth-a620ba37a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://yashuuuuuu.ai.studio"><img src="https://img.shields.io/badge/Portfolio-Visit-D4AF37?style=for-the-badge&logo=google-chrome&logoColor=black"/></a>
+  <a href="mailto:yaswanthsampathi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.instagram.com/_yashu.__07"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
+<table>
+<tr>
+<td width="60%">
+
 - 🎓 B.Tech CSE (AI & ML) at **Kalasalingam Academy of Research and Education (KARE)**
-- 🌾 I build AI-powered products for farmers, safety and productivity, not just tutorial apps
-- ⚙️ Comfortable across the stack: React, FastAPI, Flask, Supabase, Firebase, plus ML models in PyTorch
-- 🗣️ I care about multilingual, local-language experiences (Telugu, Hindi, English)
-- 🧠 Strengthening Java, Python, SQL, DSA and Generative AI every day
+- 🌾 Building AI-powered products for farmers, safety and productivity
+- ⚙️ Full-stack: React, FastAPI, Flask, Supabase, Firebase + ML in PyTorch
+- 🗣️ Love multilingual, local-language experiences (Telugu, Hindi, English)
+- 🧠 Strengthening Java, Python, SQL, DSA and Generative AI daily
 - 🌍 Based in India
+
+</td>
+<td width="40%">
+
+| 🔭 Currently |  |
+|---|---|
+| Learning | Generative AI, DSA |
+| Building | Kshethra, FarmMate |
+| Exploring | Voice + AI agents |
+| Looking for | Internships |
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 
-**Languages**
+<details open>
+<summary><b>💬 Languages</b></summary>
+<br>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,sql&perline=8" alt="Languages"/>
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,sql&perline=8" alt="Languages"/>
-</p>
+<details open>
+<summary><b>🎨 Frontend</b></summary>
+<br>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter&perline=8" alt="Frontend"/>
+</details>
 
-**Frontend**
+<details open>
+<summary><b>⚙️ Backend & APIs</b></summary>
+<br>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,express&perline=8" alt="Backend"/>
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,flutter&perline=8" alt="Frontend"/>
-</p>
+<details open>
+<summary><b>🤖 AI / ML</b></summary>
+<br>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy,pandas,opencv&perline=8" alt="AI ML"/>
+<br>
+Also: Generative AI APIs (Gemini, GPT) • CNNs (ResNet50) • Speech recognition & TTS
+</details>
 
-**Backend & APIs**
+<details>
+<summary><b>🗄️ Databases & Cloud</b></summary>
+<br>
+<img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,mysql,sqlite,mongodb&perline=8" alt="Databases"/>
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,express&perline=8" alt="Backend"/>
-</p>
-
-**AI / ML**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy,pandas,opencv&perline=8" alt="AI ML"/>
-</p>
-
-**Databases & Cloud**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,mysql,sqlite,mongodb&perline=8" alt="Databases"/>
-</p>
-
-**DevOps & Dev Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,linux,docker,postman,vscode&perline=8" alt="Tools"/>
-</p>
-
-**Also working with:** Generative AI APIs (Gemini, GPT) • CNNs (ResNet50) • Speech recognition & TTS • JWT auth • Tkinter • Termux / Android scripting
-
-**Core Areas:** Software Development | OOP | Algorithms | AI/ML | Generative AI | Database Systems
+<details>
+<summary><b>🧰 DevOps & Tools</b></summary>
+<br>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,linux,docker,postman,vscode&perline=8" alt="Tools"/>
+<br>
+Also: JWT auth • Tkinter • Termux / Android scripting
+</details>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌾 Kshethra: AI-Powered Agricultural Platform
-Full-stack platform that helps Indian farmers with AI-driven insights in their own language.
-- Multi-language support so farmers can use it in their regional language
-- Secure JWT-based authentication
-- React 18 + Vite frontend with a FastAPI backend and Supabase database
-- **Tech:** `React` `Vite` `FastAPI` `Supabase` `JWT` `Python`
+> 👇 Click any project to expand details
 
-### 🌱 FarmMate: Smart Farming for Telangana Farmers
-Farmer-first platform focused on Telangana's agriculture.
+<details>
+<summary><b>🌾 Kshethra</b> — AI-powered agricultural platform for Indian farmers</summary>
+<br>
+
+- Multi-language support so farmers can use it in their own language
+- Secure JWT-based authentication
+- React 18 + Vite frontend, FastAPI backend, Supabase database
+
+`React` `Vite` `FastAPI` `Supabase` `JWT` `Python`
+
+</details>
+
+<details>
+<summary><b>🌱 FarmMate</b> — Smart farming for Telangana farmers</summary>
+<br>
+
 - AI crop recommendations
 - Plant disease detection using a **ResNet50 CNN**
-- Smart farming calendar and hyperlocal weather integration
-- Multi-language UI with animated features showcase (Live / Coming Soon roadmap)
-- **Tech:** `Python` `PyTorch` `CNN (ResNet50)` `JavaScript` `Weather API`
+- Smart farming calendar + hyperlocal weather integration
+- Multi-language UI with a Live / Coming Soon feature roadmap
 
-### 🎙️ Chitti: JARVIS-Style Voice Assistant
-Python voice assistant that controls the OS and talks back, even in Tanglish.
+`Python` `PyTorch` `CNN (ResNet50)` `JavaScript` `Weather API`
+
+</details>
+
+<details>
+<summary><b>🎙️ Chitti</b> — JARVIS-style voice assistant (speaks Tanglish)</summary>
+<br>
+
 - Speech recognition (Google Speech API) + TTS (pyttsx3) + GPT-4o-mini
-- JARVIS-inspired Tkinter GUI with animated arc reactor, live system stats and color-coded command log
+- Tkinter GUI with animated arc reactor, live system stats and color-coded command log
 - Ported the macOS tool server to **Android / Termux**
-- **Tech:** `Python` `Tkinter` `pyttsx3` `Speech API` `GPT-4o-mini` `Termux`
 
-### 🛡️ SafeSphere: Safety & Emergency Assistance App
-- Authentication, emergency alerts and community help features
-- Gemini AI assistant for multilingual interaction
-- **Tech:** `React` `Firebase` `Gemini AI`
-- [View Repository](https://github.com/yashu440/SafeSphere-02)
+`Python` `Tkinter` `pyttsx3` `Speech API` `GPT-4o-mini` `Termux`
 
-### 🎓 GenAI Learning Platform
-- Personalized learning paths generated with Generative AI
-- Adaptive learning concepts to fit each learner
-- **Tech:** `Python` `Flask` `Generative AI`
-- [View Repository](https://github.com/yashu440/genai-learning-platform)
+</details>
 
-### ♟️ Chess Engine
-- Minimax algorithm with Alpha-Beta Pruning
-- Capture-first move ordering to cut down search time
-- **Tech:** `Python` `Game AI`
-- [View Repository](https://github.com/yashu440/chess-engine)
+<details>
+<summary><b>🚗 Night Lane</b> — top-down driving game (playable now)</summary>
+<br>
 
-### 🚗 Night Lane: Browser Driving Game
-- Top-down driving game playable on desktop and mobile browsers
-- **Tech:** `JavaScript`
-- [Play Night Lane](https://yashu440.github.io/night-lane/) • [View Repository](https://github.com/yashu440/night-lane)
+- Playable on desktop and mobile browsers
+- 👉 **[Play Night Lane](https://yashu440.github.io/night-lane/)**
 
-### ✈️ Flight Booking System
-- Core Java console app: registration, login, flight search and booking
+`JavaScript`
+
+</details>
+
+<details>
+<summary><b>✈️ Flight Booking System</b> — Core Java console app</summary>
+<br>
+
+- User registration, login, flight search and booking
 - Quick Sort for price-based flight sorting
-- **Tech:** `Core Java` `OOP` `Arrays`
 
-### ✅ Task Manager
-- Desktop app with full CRUD and persistent local storage
-- **Tech:** `Python` `SQLite` `Tkinter`
-- [View Repository](https://github.com/yashu440/task-manager)
+`Core Java` `OOP` `Arrays`
+
+</details>
+
+### 📌 Open Source Repos
+
+<p align="center">
+  <a href="https://github.com/yashu440/SafeSphere-02">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=SafeSphere-02&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
+  </a>
+  <a href="https://github.com/yashu440/genai-learning-platform">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=genai-learning-platform&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/yashu440/chess-engine">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=chess-engine&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
+  </a>
+  <a href="https://github.com/yashu440/night-lane">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=night-lane&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
+  </a>
+  <a href="https://github.com/yashu440/task-manager">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yashu440&repo=task-manager&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" />
+  </a>
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=yashu440&show_icons=true&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37" height="165" alt="GitHub Stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashu440&layout=compact&theme=transparent&hide_border=true&title_color=D4AF37" height="165" alt="Top Languages"/>
 </p>
 
----
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashu440&bg_color=0D0D0D&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
+</p>
 
-## 🤝 Connect With Me
+### 🐍 Contribution Snake
 
 <p align="center">
-  <a href="https://github.com/yashu440">GitHub</a> •
-  <a href="https://www.linkedin.com/in/sampathi-yaswanth-a620ba37a/">LinkedIn</a> •
-  <a href="https://yashuuuuuu.ai.studio">Portfolio</a> •
-  <a href="mailto:yaswanthsampathi@gmail.com">Email</a>
+  <img src="https://raw.githubusercontent.com/yashu440/yashu440/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <b>Got an idea, internship or project? Click and say hi 👇</b>
+</p>
+
+<p align="center">
+  <a href="mailto:yaswanthsampathi@gmail.com?subject=Hi%20Yaswanth%20👋"><img src="https://img.shields.io/badge/✉️_Send_me_an_email-D4AF37?style=for-the-badge&labelColor=0D0D0D"/></a>
+  <a href="https://www.linkedin.com/in/sampathi-yaswanth-a620ba37a/"><img src="https://img.shields.io/badge/💼_Connect_on_LinkedIn-0077B5?style=for-the-badge&labelColor=0D0D0D"/></a>
+  <a href="https://yashuuuuuu.ai.studio"><img src="https://img.shields.io/badge/🌐_See_my_portfolio-D4AF37?style=for-the-badge&labelColor=0D0D0D"/></a>
 </p>
 
 <p align="center">
   <i>"Learning continuously, building consistently, and improving every day."</i>
 </p>
 
-<p align="center">Thanks for visiting my profile! 😊</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:D4AF37,100:0D0D0D&height=100&section=footer" width="100%"/>
